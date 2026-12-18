@@ -17,6 +17,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Build
+        run: npm run build
       - name: Apply D1 migrations
         run: npx wrangler d1 migrations apply DB --remote
         env:
