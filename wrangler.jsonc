@@ -1,5 +1,5 @@
 {
-  "": "node_modules/wrangler/config-schema.json",
+  "$schema": "node_modules/wrangler/config-schema.json",
   "name": "formzero",
   "compatibility_date": "2025-04-04",
   "compatibility_flags": ["nodejs_compat"],
